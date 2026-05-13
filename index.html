@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Tawasol</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Noto+Kufi+Arabic:wght@400;600;800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              mono: ['"JetBrains Mono"', 'monospace'],
+              sans: ['Inter', 'sans-serif'],
+              arabic: ['"Noto Kufi Arabic"', 'sans-serif'],
+            },
+            colors: {
+              tawasol: {
+                950: '#ffffff', // White (Main Background)
+                900: '#fafafa', // Neutral 50 (Secondary BG)
+                800: '#f5f5f5', // Neutral 100 (Borders/Cards)
+                700: '#e5e5e5', // Neutral 200
+                500: '#10b981', // Emerald 500 (Primary Action)
+                400: '#34d399', // Emerald 400 (Highlights)
+                gold: '#f59e0b', // Amber 500 (Branding/Attention)
+                alert: '#ef4444',
+                off: '#d4d4d8',
+                text: '#171717', // Neutral 900
+                textLight: '#525252' // Neutral 500
+              }
+            },
+            animation: {
+              'pulse-fast': 'pulse 1s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+              'flash-yellow': 'flashYellow 1s ease-in-out infinite',
+            },
+            keyframes: {
+              flashYellow: {
+                '0%, 100%': { backgroundColor: 'rgba(251, 191, 36, 0.05)' }, // Gold flash
+                '50%': { backgroundColor: 'rgba(251, 191, 36, 0.2)' },
+              }
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+      body {
+        background-color: #ffffff; /* White */
+        color: #171717; /* Neutral 900 */
+        overflow: hidden;
+        touch-action: manipulation; /* Improves touch response */
+      }
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+      /* Prevent text selection during PTT usage */
+      .noselect {
+        -webkit-touch-callout: none;
+        -webkit-user-select: none;
+        -khtml-user-select: none;
+        -moz-user-select: none;
+        -ms-user-select: none;
+        user-select: none;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "@google/genai": "https://esm.sh/@google/genai@^1.41.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

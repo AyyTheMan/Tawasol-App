@@ -1,0 +1,9 @@
+{
+  "name": "Tawasol: Holy Sites Connection",
+  "description": "Tactical translation bridge for Servants of the Holy Sites. Features Push-to-Talk instant translation, medical mode, and high-contrast accessibility.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
